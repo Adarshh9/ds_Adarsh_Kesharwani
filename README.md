@@ -108,7 +108,7 @@ ds_adarsh_kesharwani/
 - Datasets: `fear_greed_index.csv`, `historical_data.csv`
 
 ### Instructions
-1. Open `notebook_1.ipynb` in Google Colab
+1. Open `notebook_1.ipynb` in [Google Colab](https://colab.research.google.com/drive/1T-o-zx-RRzuY76TlFeUBzGDLPksxPcxx?usp=sharing)
 2. Upload both CSV files
 3. Run all cells sequentially
 4. Outputs save automatically to `csv_files/` and `outputs/`
